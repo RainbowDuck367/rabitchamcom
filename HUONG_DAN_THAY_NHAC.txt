@@ -1,0 +1,5 @@
+HƯỚNG DẪN ĐỔI NHẠC MP3 RIÊNG (KHÔNG CẦN SỬA CODE):
+1. Trong thư mục assets/ hiện đã có sẵn file music.wav (bản Lo-Fi Merry Christmas đầy đủ dài 01:12 gồm 3 đoạn hòa âm).
+2. Khi muốn thay bằng bài hát MP3 riêng của bro, chỉ cần copy file nhạc vào thư mục assets/ này và đổi tên thành:
+   music.mp3
+3. Web đã cấu hình tự động ưu tiên phát assets/music.mp3 trước assets/music.wav!
