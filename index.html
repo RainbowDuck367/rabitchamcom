@@ -5,16 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>lehonganh99 • Bio</title>
   <meta name="description" content="Trang bio cá nhân của lehonganh99 (honganh) — Vibe coding, Gaming & Antigravity." />
-  <link rel="icon" type="image/jpeg" href="assets/avatar.jpg" />
+  <link rel="icon" type="image/jpeg" href="avatar.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body data-glass="sheer">
   <!-- Fullscreen 4K Background + Parallax + Ambient Aura -->
   <div class="bg-layer" id="bg-layer" aria-hidden="true">
-    <img src="assets/bg.jpg" alt="" class="bg-image" id="bg-image" />
+    <img src="bg.jpg" alt="" class="bg-image" id="bg-image" />
     <div class="bg-aura"></div>
     <div class="bg-scrim"></div>
   </div>
@@ -26,7 +26,7 @@
   <div id="enter-overlay" class="enter-overlay" role="button" tabindex="0" aria-label="Bấm vào màn hình để mở trang bio và phát nhạc">
     <div class="enter-card">
       <div class="enter-avatar-ring">
-        <img src="assets/avatar.jpg" alt="lehonganh99 avatar" class="enter-avatar" />
+        <img src="avatar.jpg" alt="lehonganh99 avatar" class="enter-avatar" />
       </div>
       <p class="enter-title" id="splash-name">lehonganh99</p>
       <p class="enter-hint">
@@ -84,7 +84,7 @@
           <!-- Profile Card -->
           <article class="glass-card profile-card tilt-card reveal-item" style="--delay: 70ms;">
             <div class="avatar-wrap">
-              <img src="assets/avatar.jpg" alt="Avatar lehonganh99" class="avatar-img" id="profile-avatar" />
+              <img src="avatar.jpg" alt="Avatar lehonganh99" class="avatar-img" id="profile-avatar" />
               <span class="status-dot status-online" id="presence-dot" title="Discord Status"></span>
             </div>
             <h1 class="display-name" id="display-name">lehonganh99</h1>
@@ -175,13 +175,13 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-  <!-- Audio Engine: Auto-prioritizes assets/music.mp3 if you drop one in, falls back to built-in 01:12 assets/music.wav -->
+  <!-- Audio Engine: Auto-prioritizes music.mp3 if you drop one in, falls back to built-in 01:12 music.wav -->
   <audio id="bg-music" loop preload="auto">
-    <source src="assets/music.mp3" type="audio/mpeg" />
-    <source src="assets/music.wav" type="audio/wav" />
+    <source src="music.mp3" type="audio/mpeg" />
+    <source src="music.wav" type="audio/wav" />
   </audio>
 
-  <script src="js/config.js"></script>
-  <script src="js/script.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
